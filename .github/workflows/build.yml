@@ -1,7 +1,7 @@
 name: Build Android APK
 
 on:
-  workflow_dispatch: # هذا الأمر يتيح لك تشغيل التحويل بضغطة زر يدوياً
+  workflow_dispatch: 
 
 jobs:
   build:
@@ -20,6 +20,7 @@ jobs:
       - name: Setup Flutter
         uses: subosito/flutter-action@v2
         with:
+          flutter-version: '3.19.6' # هذا هو السطر السحري الذي سيحل المشكلة
           channel: 'stable'
 
       - name: Setup Python
